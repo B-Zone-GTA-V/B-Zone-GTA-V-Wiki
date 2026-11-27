@@ -1879,22 +1879,25 @@ Se aplică sancțiunea de la <a href="#5.4">#5.4 Condus NON-RP</a>
     </table>
 </div>
 
-#### <a id="5.5.1"></a><span style="color: #0088CC">5.5.1 Blocajele</span>
-
-Blocajul reprezintă acțiunea de a obstrucționa intenționat deplasarea unui vehicul, jucător sau accesul într-o zonă, folosind mijloace fizice (vehicule, obiecte).
+#### <a id="5.5.1"></a><span style="color: #0088CC">5.5.1 Reverse Car Ram (RCR)</span>
 
 <div class="rule-box rule-red">
 <div class="title">STRICT INTERZIS să:</div>
 
-- blocarea a mai mult de o bandă de mers folosind obiecte
-- blocarea a mai mult de o bandă de mers folosind obiecte sau vehicule <span style="color: yellowgreen">în cazul autostrăzilor</span>
-- blocajele făcute din scurt ce garantează împactul cu un alt autovehicul (poate să fie sancționat și cu <span style="color: red">**NF**</span> în cazuri mai grave)
+- pătrunzi intenționat și brusc cu un vehicul în traiectoria de deplasare a unui alt autovehicul, fără a-i oferi conducătorului acestuia timpul necesar pentru a evita impactul (în cazurile grave, acțiunea poate fi sancționată și cu <span style="color: red">**NF**</span>)
+- blochezi mai mult de o bandă de mers folosind obiecte pe <span style="color: yellowgreen">**DRUMURI** sau **AUTOSTRAZI**</span>
+- blochezi mai mult de o bandă de mers folosind obiecte sau vehicule <span style="color: yellowgreen">în cazul **AUTOSTRAZILOR**</span>
+
 </div>
 
 <div class="rule-box rule-yellow">
 <div class="title">Mențiuni:</div>
 
-- blocajele trebuie făcute din timp sau la viteze suficient de mici cu scopul de a oferii celor împlicați în urmărire timp suficient pentru a evita impactul cu blocajul
+- Reverse Car Ram vizează strict manevrele prin care un jucător pătrunde brusc cu vehiculul în fața unui alt autovehicul aflat în deplasare, forțând producerea unei coliziuni
+- frânarea în fața unui alt autovehicul, inclusiv brake check-urile, reducerea bruscă a vitezei sau oprirea pe direcția de deplasare nu constituie RCR
+- configurația, lățimea sau tipul drumului nu influențează încadrarea unei acțiuni ca RCR. Blocarea unui gang, pod, drum îngust sau a unei căi de acces nu constituie RCR sau PG prin simplul fapt că jucătorul nu mai are posibilitatea de a continua deplasarea sau de a ocoli vehiculul
+- blocajele sunt permise atât timp cât nu presupun pătrunderea bruscă în traiectoria unui autovehicul sau viteza este suficient de redusă
+
 </div>
 
 <div class="rule-box rule-sanction">
