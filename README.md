@@ -46,6 +46,15 @@ git push origin master
 8. **Review and Merge:** After submitting a PR, the maintainers of this repository will review your changes. Once approved, your changes will be merged into the main Wiki repository.
 
 
+## Changing the Server Rules
+
+If your change to the server rules is one players should know about, run this in the same PR:
+```bash
+npm run rules:updated
+```
+It sets today's date in `docs/public/rules-version.json`. The game server checks that. Skip it for typo fixes and formatting.
+
+
 ## Need Help?
 
 If you have any questions or need assistance with contributing to the Wiki, feel free to reach out to us by opening an issue in this repository.
