@@ -122,6 +122,7 @@ export default defineConfig({
               { text: 'Frizerii', link: '/server/shops/hairstyle' },
               { text: 'Benzinării', link: '/server/shops/gasstation' },
               { text: 'Dealer Auto', link: '/server/shops/dealership' },
+              { text: 'Salon de Unghii', link: '/server/shops/nailsalon' }, 
               { text: 'Magazin de Haine', link: '/server/shops/clothing' },
               { text: 'Magazin de Arme Albe', link: '/server/shops/meleeweapon' },
               { text: 'Magazin de Tatuaje', link: '/server/shops/tattoo' },

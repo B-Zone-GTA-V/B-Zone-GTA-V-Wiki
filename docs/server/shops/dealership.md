@@ -6,7 +6,7 @@ outline: deep
 
 ## Introducere
 
-Comunitatea B-Zone dispune de 3 reprezentanțe: Auto, Bărci și Elicoptere. Fiecare reprezentanță are câte 2 dealeri, unul pentru vehicule vanilla, iar altele pentru achiziționarea cu Gold. La reprezentanța auto este un dealer pentru vehiculele addon.
+Comunitatea B-Zone dispune de 3 reprezentanțe: Auto, Bărci și Elicoptere. Fiecare reprezentanță are un singur dealer, de unde poți achiziționa toate vehiculele disponibile, atât cu bani, cât și cu Gold. La reprezentanța auto, tot de la acest dealer se pot cumpăra și vehiculele addon.
 
 La crearea caracterului, aveți posibilitatea de a achiziționa un vehicul de început precum Asbo și Blista.
 
